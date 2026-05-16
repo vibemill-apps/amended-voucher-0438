@@ -74,3 +74,4 @@ if __name__ == "__main__":
         theme="soft",
         clear_btn="Clear chat",
     ).launch()
+# not sure why
